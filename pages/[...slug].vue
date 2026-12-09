@@ -118,6 +118,9 @@
       </div>
     </div>
 
+    <!-- 星际粒子星云背景：z-index 介于幻灯片背景与内容之间，pointer-events:none 不影响交互 -->
+    <ParticleBackground />
+
     <!-- Reveal 客户端初始化前的遮罩：初始化完成或失败后移除 -->
     <div v-if="!revealReady" class="fixed inset-0 flex items-center justify-center bg-black z-50">
       <div v-if="initError" class="text-center px-4">
